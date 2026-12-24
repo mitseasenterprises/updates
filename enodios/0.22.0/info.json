@@ -1,0 +1,20 @@
+{
+  "version": "0.22.0",
+  "files": {
+    "school": {
+      "file": "school.apk",
+      "size": 47705571,
+      "sha256": "5af47a49493f4363830d822fa3dac532cba2065389a5090c71cc03e69b99220a"
+    },
+    "insurance": {
+      "file": "insurance.apk",
+      "size": 47709667,
+      "sha256": "0951e9f2a4836d67490e6cb48b22efdc3e3afa78264d899e43b1e1ab08a31a2c"
+    },
+    "both": {
+      "file": "both.apk",
+      "size": 47656419,
+      "sha256": "413107a636eabcf8be6bd7012f50d6040a3660c88fbf18395d905f9fc4124f3a"
+    }
+  }
+}

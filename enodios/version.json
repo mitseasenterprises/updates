@@ -1,0 +1,59 @@
+{
+  "mac": {
+    "version": "0.23.23",
+    "note": "Θεματολογία θεωρίας και για μοτοσυκλέτες (A, A1, A2, AM)",
+    "files": {
+      "school": {
+        "url": "https://raw.githubusercontent.com/mitseasenterprises/updates/main/enodios/latest/mac/Automedon-Mac.zip",
+        "size": 76888309,
+        "sha256": "f0bdf52a0dcceb0ad8dbb3b0ca6d58a335c0fe950ce0c1eda7a09f6211b021a4"
+      },
+      "school-intel": {
+        "url": "https://raw.githubusercontent.com/mitseasenterprises/updates/main/enodios/latest/mac/Automedon-Mac-Intel.zip",
+        "size": 80212918,
+        "sha256": "1ff309dcc616c01ff62b9b910e88a9611e503ebd675ba3c53166ffdb288066cc"
+      },
+      "insurance": {
+        "url": "https://raw.githubusercontent.com/mitseasenterprises/updates/main/enodios/latest/mac/Ladon-Mac.zip",
+        "size": 76882926,
+        "sha256": "597ebb962eb2c60623f0189f655f31b44c634a5cfd35d074f468b1026dc678ba"
+      },
+      "insurance-intel": {
+        "url": "https://raw.githubusercontent.com/mitseasenterprises/updates/main/enodios/latest/mac/Ladon-Mac-Intel.zip",
+        "size": 80207543,
+        "sha256": "165bf6c6da2825c737b0f68f9c7a6323bb9a5239acb12e04b4d4808cd258b31e"
+      },
+      "both": {
+        "url": "https://raw.githubusercontent.com/mitseasenterprises/updates/main/enodios/latest/mac/Enodios-Mac.zip",
+        "size": 76827116,
+        "sha256": "e6f27c316679bdeb8b724b77317dc3030c3886b57016bae7f2992242fb7a2557"
+      },
+      "both-intel": {
+        "url": "https://raw.githubusercontent.com/mitseasenterprises/updates/main/enodios/latest/mac/Enodios-Mac-Intel.zip",
+        "size": 80151728,
+        "sha256": "b799a3cab337d2c4dda250b675d0d27f78e95313ad6b638946ac5286948ab432"
+      }
+    }
+  },
+  "windows": {
+    "version": "0.22.0",
+    "note": "Αυτόματη ενημέρωση: «Ενημέρωση τώρα» κατεβάζει, ελέγχει και εγκαθιστά τη νέα έκδοση στη θέση της παλιάς",
+    "files": {
+      "school": {
+        "url": "https://raw.githubusercontent.com/mitseasenterprises/updates/main/enodios/latest/windows/Automedon-Setup.exe",
+        "size": 74551832,
+        "sha256": "1598bfbf9a8a888cc9e5ea3c0484cd2dae723f911ba024be29ec2e58fc6f0773"
+      },
+      "insurance": {
+        "url": "https://raw.githubusercontent.com/mitseasenterprises/updates/main/enodios/latest/windows/Ladon-Setup.exe",
+        "size": 74553118,
+        "sha256": "769a8384efba4d457c958367c3afe682d4cdc9c7162bcca9f5ffbd5f21142a96"
+      },
+      "both": {
+        "url": "https://raw.githubusercontent.com/mitseasenterprises/updates/main/enodios/latest/windows/Enodios-Setup.exe",
+        "size": 74527119,
+        "sha256": "2ef5e8c0b3cd3e90297d29f13ac7f102f135b30048e9e1eea3252928dd78b221"
+      }
+    }
+  }
+}

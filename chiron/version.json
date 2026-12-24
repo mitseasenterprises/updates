@@ -1,0 +1,29 @@
+{
+  "mac": {
+    "version": "0.22.1",
+    "note": "Χείρων: κάρτες υγείας και δελτία με υπενθυμίσεις, απόδειξη είσπραξης χωρίς επίσημες, καθαρή αναζήτηση, Στοιχεία συλλόγου",
+    "files": {
+      "chiron": {
+        "url": "https://raw.githubusercontent.com/mitseasenterprises/updates/main/chiron/latest/mac/Chiron-Mac.zip",
+        "size": 77622623,
+        "sha256": "9b7c4c83fc59f1d2eb94a39f0d192ec3293ffdfaac9248fa07fe051341d48b3e"
+      },
+      "chiron-intel": {
+        "url": "https://raw.githubusercontent.com/mitseasenterprises/updates/main/chiron/latest/mac/Chiron-Mac-Intel.zip",
+        "size": 80947218,
+        "sha256": "6099c4a16751575bc9e1eb2a9cb6757057d77ff55b5253ac7029546f900efb50"
+      }
+    }
+  },
+  "windows": {
+    "version": "0.22.1",
+    "note": "Χείρων: κάρτες υγείας και δελτία με υπενθυμίσεις, απόδειξη είσπραξης χωρίς επίσημες, καθαρή αναζήτηση, Στοιχεία συλλόγου",
+    "files": {
+      "chiron": {
+        "url": "https://raw.githubusercontent.com/mitseasenterprises/updates/main/chiron/latest/windows/Chiron-Setup.exe",
+        "size": 74738424,
+        "sha256": "d918cd69a76effa88627aeae07fa3f0a71b8526cce78e2e27d23b2c43b39a432"
+      }
+    }
+  }
+}
